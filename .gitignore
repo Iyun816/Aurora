@@ -1,0 +1,30 @@
+# Rust build output
+/target/
+target/
+**/target/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.lib
+*.rlib
+*.rmeta
+*.obj
+*.o
+*.so
+*.dylib
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+
+# Local logs and diagnostics
+*.log

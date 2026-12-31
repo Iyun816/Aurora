@@ -1,0 +1,14 @@
+[package]
+name = "aurora-host"
+description = "Native messaging host: passes Edge download reports on to the Aurora shell"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aurora-host"
+path = "src/main.rs"
+
+[dependencies]
